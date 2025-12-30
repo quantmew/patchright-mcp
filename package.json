@@ -1,0 +1,33 @@
+{
+  "name": "patchright-mcp",
+  "version": "1.0.0",
+  "description": "Patchright MCP server with browser session inheritance support",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.27.3",
+    "@modelcontextprotocol/sdk": "^1.11.0",
+    "better-sqlite3": "^11.7.0",
+    "classic-level": "^1.4.1",
+    "keytar": "^7.9.0",
+    "patchright": "^1.52.1",
+    "zod": "^3.22.4"
+  },
+  "optionalDependencies": {
+    "@aspect-build/dpapi": "^0.0.4"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2",
+    "tsx": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
